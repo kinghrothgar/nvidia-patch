@@ -1435,6 +1435,12 @@
                     "driver_url": "https://international.download.nvidia.com/XFree86/Linux-x86_64/595.84/NVIDIA-Linux-x86_64-595.84.run"
                 },
                 {
+                    "version": "595.104.02",
+                    "nvenc_patch": true,
+                    "nvfbc_patch": true,
+                    "driver_url": "https://international.download.nvidia.com/XFree86/Linux-x86_64/595.104.02/NVIDIA-Linux-x86_64-595.104.02.run"
+                },
+                {
                     "version": "610.43.02",
                     "nvenc_patch": true,
                     "nvfbc_patch": true,
@@ -1475,6 +1481,36 @@
                     "nvenc_patch": true,
                     "nvfbc_patch": true,
                     "driver_url": "http://international.download.nvidia.com/XFree86/Linux-x86_64/615.71.09/NVIDIA-Linux-x86_64-615.71.09.run"
+                },
+                {
+                    "version": "615.71.10",
+                    "nvenc_patch": true,
+                    "nvfbc_patch": true,
+                    "driver_url": "https://developer.download.nvidia.com/compute/cuda/repos/debian13/x86_64/cuda-drivers_615.71.10-1_amd64.deb"
+                },
+                {
+                    "version": "615.78.08",
+                    "nvenc_patch": true,
+                    "nvfbc_patch": true,
+                    "driver_url": "https://us.download.nvidia.com/XFree86/Linux-x86_64/615.78.08/NVIDIA-Linux-x86_64-615.78.08.run"
+                },
+                {
+                    "version": "580.196.07",
+                    "nvenc_patch": true,
+                    "nvfbc_patch": true,
+                    "driver_url": "https://us.download.nvidia.com/XFree86/Linux-x86_64/580.196.07/NVIDIA-Linux-x86_64-580.196.07.run"
+                },
+                {
+                    "version": "620.70.06",
+                    "nvenc_patch": true,
+                    "nvfbc_patch": true,
+                    "driver_url": "http://international.download.nvidia.com/XFree86/Linux-x86_64/620.70.06/NVIDIA-Linux-x86_64-620.70.06.run"
+                },
+                {
+                    "version": "595.112.07",
+                    "nvenc_patch": true,
+                    "nvfbc_patch": true,
+                    "driver_url": "https://international.download.nvidia.com/XFree86/Linux-x86_64/595.112.07/NVIDIA-Linux-x86_64-595.112.07.run"
                 }
             ],
             "example": {
@@ -5363,6 +5399,60 @@
                     "patch64_url": "win10_x64/617.14/nvencodeapi64.1337",
                     "patch32_url": "win10_x64/617.14/nvencodeapi.1337",
                     "driver_url": "https://international.download.nvidia.com/Windows/617.14/617.14-desktop-win10-win11-64bit-international-dch-whql.exe"
+                },
+                {
+                    "os": "win10",
+                    "product": "GeForce",
+                    "version": "617.42",
+                    "variant": "DCH",
+                    "patch64_url": "win10_x64/617.42/nvencodeapi64.1337",
+                    "patch32_url": "win10_x64/617.42/nvencodeapi.1337",
+                    "driver_url": "https://international.download.nvidia.com/Windows/617.42/617.42-desktop-win10-win11-64bit-international-dch-whql.exe"
+                },
+                {
+                    "os": "win10",
+                    "product": "GeForce",
+                    "version": "621.01",
+                    "variant": "DCH",
+                    "patch64_url": "win10_x64/621.01/nvencodeapi64.1337",
+                    "patch32_url": "win10_x64/621.01/nvencodeapi.1337",
+                    "driver_url": "https://international.download.nvidia.com/Windows/621.01/621.01-desktop-win10-win11-64bit-international-dch-whql.exe"
+                },
+                {
+                    "os": "win10",
+                    "product": "GeForce",
+                    "version": "621.12",
+                    "variant": "DCH (Notebook Hotfix)",
+                    "patch64_url": "win10_x64/621.12/nvencodeapi64.1337",
+                    "patch32_url": "win10_x64/621.12/nvencodeapi.1337",
+                    "driver_url": "https://international.download.nvidia.com/Windows/621.12hf/621.12-desktop-notebook-win10-win11-64bit-international-dch.hf.exe"
+                },
+                {
+                    "os": "win10",
+                    "product": "GeForce",
+                    "version": "621.14",
+                    "variant": "DCH",
+                    "patch64_url": "win10_x64/621.14/nvencodeapi64.1337",
+                    "patch32_url": "win10_x64/621.14/nvencodeapi.1337",
+                    "driver_url": "https://international.download.nvidia.com/Windows/621.14/621.14-desktop-win10-win11-64bit-international-dch-whql.exe"
+                },
+                {
+                    "os": "win10",
+                    "product": "GeForce",
+                    "version": "621.24",
+                    "variant": "DCH",
+                    "patch64_url": "win10_x64/621.24/nvencodeapi64.1337",
+                    "patch32_url": "win10_x64/621.24/nvencodeapi.1337",
+                    "driver_url": "https://international.download.nvidia.com/Windows/621.24/621.24-desktop-win10-win11-64bit-international-dch-whql.exe"
+                },
+                {
+                    "os": "win10",
+                    "product": "GeForce",
+                    "version": "621.40",
+                    "variant": "DCH",
+                    "patch64_url": "win10_x64/621.40/nvencodeapi64.1337",
+                    "patch32_url": "win10_x64/621.40/nvencodeapi.1337",
+                    "driver_url": "https://international.download.nvidia.com/Windows/621.40/621.40-desktop-win10-win11-64bit-international-dch-whql.exe"
                 }
             ]
         }
